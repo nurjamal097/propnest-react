@@ -1,0 +1,77 @@
+@use '../utils' as *;
+/*---------------------------------
+    Typography css start 
+---------------------------------*/
+
+* {
+	margin: 0;
+	padding: 0;
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box;
+}
+
+html {
+	font-size: 10px;
+}
+
+body {
+	font-size: 18px;
+	font-weight: 400;
+	color: var(--black);
+	line-height: 1.5;
+	font-family: var(--ff-heading);
+}
+p {
+	font-size: 17px;
+	font-weight: 400;
+	color: var(--text-body);
+	font-family: var(--ff-body);
+	margin-bottom: 30px;
+	line-height: 1.62;
+	@media #{$sm}{
+		font-size: 20px;
+	}
+  }
+  
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	font-family: var(--ff-heading);
+	color: var(--black);
+	margin-top: 0px;
+	line-height: 1.2;
+	margin-bottom: 0;
+	font-weight: 500;
+	word-break: break-word;
+}
+
+h1 {
+	font-size: var(--fs-h1);
+}
+
+h2 {
+	font-size: var(--fs-h2);
+}
+
+h3 {
+	font-size: var(--fs-h3);
+}
+
+h4 {
+	font-size: var(--fs-h4);
+}
+
+h5 {
+	font-size: var(--fs-h5);
+
+	&.small {
+		font-size: 20px;
+	}
+}
+
+h6 {
+	font-size: var(--fs-h6);
+}

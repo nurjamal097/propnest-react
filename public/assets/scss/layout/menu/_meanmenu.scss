@@ -1,0 +1,208 @@
+@use '../../utils' as *;
+
+/*----------------------------------------*/
+/*  5.1 Meanmenu css
+/*----------------------------------------*/
+
+/* Mean menu customize */
+.mean-container{
+	& a{
+		&.meanmenu-reveal{
+			width: 22px;
+			height: 22px;
+			padding: 13px 13px 11px 13px;
+			position: absolute;
+			top: 0;
+			right: 0;
+			cursor: pointer;
+			color: var(--black);
+			text-decoration: none;
+			font-size: 17px;
+			text-indent: -9999em;
+			line-height: 22px;
+			font-size: 1px;
+			font-weight: 700;
+			display: none !important;
+			& span{
+				display: block;
+				background: var(--black);
+				height: 3px;
+				margin-top: 3px;
+			}
+		}
+	}
+	& .mean-push{
+		float: left;
+		width: 100%;
+		padding: 0;
+		margin: 0;
+		clear: both;
+	}
+	& .mean-nav{
+		background: none;
+		margin-top: 0;
+		float: left;
+		width: 100%;
+		margin-bottom: 30px;
+		& .wrapper{
+			width: 100%;
+			padding: 0;
+			margin: 0;
+		}
+		& > ul{
+			padding: 0;
+			margin: 0;
+			width: 100%;
+			list-style-type: none;
+			display: block !important;
+			& > li{
+				&:first-child{
+					& > a{
+						border-top: 0;
+					}
+				}
+			}
+			.mean-expand{
+				position: relative;
+				&:hover{
+					&::before{
+						color: var(--primary) !important;
+					}
+				}
+				&::before{
+					position: absolute;
+					right: 10px;
+					top: 50%;
+					transform: translateY(-50%);
+					content: "\f107";
+					font-family: var(--ff-fontawesome);
+					color: var(--black);
+					transition: .35s;
+				}
+			}
+			.mean-expand.mean-clicked{
+				color: var(--primary);
+				&::before{
+					transform: translateY(-50%) rotate(180deg);
+					color: var(--primary) !important;
+				}
+			}
+		}
+		& ul{
+			padding: 0;
+			margin: 0;
+			width: 100%;
+			list-style-type: none;
+			& li{
+				position: relative;
+				float: left;
+				width: 100%;
+				border-top: 1px solid #E0E0E0 ;
+			 &:first-child{
+					border-top: 0 !important;
+				}
+				&.mean-last{
+					border-bottom: none;
+					margin-bottom: 0;
+				}
+				& > a{
+					&:hover{
+						color: var(--primary);
+					 }
+				}
+				& a,
+				& span{
+					display: block;
+					float: left;
+					width: 90%;
+					padding: 10px 5%;
+					margin: 0;
+					text-align: left;
+					text-decoration: none;
+					text-transform: capitalize;
+					width: 100%;
+					padding: 12px 0;
+					color: var(--black);
+					font-size: 16px;
+					line-height: 1.5;
+					font-weight: 500;
+					@media #{$md}{
+						padding: 16px 0;
+					}
+				}
+				& li{
+					&:first-child{
+						border-top: 1px solid #E0E0E0  !important;
+					}
+					& a{
+						width: 90%;
+						padding: 10px 7%;
+						text-shadow: none !important;
+						visibility: visible;
+						position: relative;
+						font-size: 16px;
+						font-weight: 400;
+						color: var(--black);
+						&:hover{
+							&::before{
+								background-color: var(--primary);
+							}
+						}
+						&::before{
+							position: absolute;
+							height: 1px;
+							width: 10px;
+							background-color: var(--black);
+							left: 7px;
+							top: 50%;
+							transform: translateY(-50%);
+							content: "";
+						}
+					}
+
+					& li{
+						& a{
+							width: 80%;
+							padding: 10px 12%;
+						}
+
+						& li{
+							& a{
+								width: 70%;
+								padding: 10px 17%;
+							}
+
+							& li{
+								& a{
+									width: 60%;
+									padding: 10px 20%;
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+	& .mean-bar{
+		padding: 0;
+		min-height: auto;
+		background: none;
+		float: left;
+		width: 100%;
+		position: relative;
+		padding: 4px 0;
+		min-height: 42px;
+		z-index: 999999;
+		@media #{$xs} {
+			width: 100%;
+		}
+	}
+	& .mean-bar,
+	& .mean-bar *{
+		/* Fix for box sizing on Foundation Framework etc. */
+		-webkit-box-sizing: content-box;
+		-moz-box-sizing: content-box;
+		box-sizing: content-box;
+	}
+}

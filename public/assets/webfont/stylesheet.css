@@ -1,0 +1,116 @@
+@font-face {
+    font-family: 'NeuSans Trial Book';
+    src: url('NeuSansTrial-Book.woff2') format('woff2'),
+        url('NeuSansTrial-Book.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'NeuSans Trial';
+    src: url('NeuSansTrial-BlackItalic.woff2') format('woff2'),
+        url('NeuSansTrial-BlackItalic.woff') format('woff');
+    font-weight: 800;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'NeuSans Trial';
+    src: url('NeuSansTrial-Bold.woff2') format('woff2'),
+        url('NeuSansTrial-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'NeuSans Trial';
+    src: url('NeuSansTrial-BoldItalic.woff2') format('woff2'),
+        url('NeuSansTrial-BoldItalic.woff') format('woff');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'NeuSans Trial';
+    src: url('NeuSansTrial-Black.woff2') format('woff2'),
+        url('NeuSansTrial-Black.woff') format('woff');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'NeuSans Trial Book';
+    src: url('NeuSansTrial-BookItalic.woff2') format('woff2'),
+        url('NeuSansTrial-BookItalic.woff') format('woff');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'NeuSans Trial';
+    src: url('NeuSansTrial-Light.woff2') format('woff2'),
+        url('NeuSansTrial-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'NeuSans Trial';
+    src: url('NeuSansTrial-Regular.woff2') format('woff2'),
+        url('NeuSansTrial-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'NeuSans Trial';
+    src: url('NeuSansTrial-Medium.woff2') format('woff2'),
+        url('NeuSansTrial-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'NeuSans Trial';
+    src: url('NeuSansTrial-LightItalic.woff2') format('woff2'),
+        url('NeuSansTrial-LightItalic.woff') format('woff');
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'NeuSans Trial';
+    src: url('NeuSansTrial-MediumItalic.woff2') format('woff2'),
+        url('NeuSansTrial-MediumItalic.woff') format('woff');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'NeuSans Trial';
+    src: url('NeuSansTrial-RegularItalic.woff2') format('woff2'),
+        url('NeuSansTrial-RegularItalic.woff') format('woff');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'tgl17 serif fam';
+    src: url('LunarType-Regular.woff2') format('woff2'),
+        url('LunarType-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}

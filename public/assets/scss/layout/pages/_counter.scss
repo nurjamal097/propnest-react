@@ -1,0 +1,44 @@
+@use "../../utils" as *;
+
+/*----------------------------------------*/
+/*  8.12 Counter css
+/*----------------------------------------*/
+.counter-number{
+  font: 400 40px/0.9 var(--ff-bebas);
+  display: inline-flex;
+  align-items: center;
+  @media #{$sm}{
+    font-size: 100px;
+  }
+}
+.counter-inner{
+  p{
+    font-size: 15px;
+    @media #{$sm}{
+      font-size: 20px;
+    }
+  }
+}
+.single-count{
+  p{
+    font-size: 20px;
+  }
+}
+.counter-area{
+  padding-left: 20px;
+  padding-right: 20px;
+  @media #{$sm}{
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+}
+.counter-wrapper{
+  border-bottom: 1px solid #000000;
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 30px;
+  @media #{$sm}{
+    padding-bottom: 100px;
+    gap: 0;
+  }
+}

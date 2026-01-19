@@ -1,0 +1,258 @@
+@use "../../utils" as *;
+
+/*----------------------------------------*/
+/*  8.5 Contact css
+/*----------------------------------------*/
+.contact-area{
+    padding-left: 40px;
+    padding-right: 40px;
+    display: grid;
+    grid-template-columns: 1050px 1fr;
+    gap: 30px;
+    margin-bottom: 100px;
+    p{
+        font-size: 21px;
+        color: var(--black);
+        max-width: 530px;
+        margin-bottom: 40px;
+    }
+}
+.contact-page-title-area{
+    padding-top: 220px;
+    max-width: 1030px;
+    padding-left: 40px;
+    P{
+        font-size: 24px;
+        color: var(--black);
+        max-width: 700px;
+        margin-bottom: 0;
+    }
+}
+.contact-page-title{
+    font-family: var(--ff-bebas);
+    font-size: 180px;
+    line-height: .9;
+    letter-spacing: -2%;
+    margin-bottom: 25px;
+    span{
+        font-family: var(--ff-lunar);
+    }
+}
+.contact-title{
+    font-family: var(--ff-bebas);
+    font-size: 60px;
+    letter-spacing: -2%;
+    span{
+        font-family: var(--ff-lunar);
+    }
+}
+.contact-field-wrapper{
+    background-color: var(--white);
+    padding: 50px 70px;
+    border-radius: 16px;
+}
+.input-field{
+    label{
+      font-size: 16px;  
+      color: var(--black);
+      margin-bottom: 15px;
+      display: block;
+    }
+    input{
+        height: 60px;
+        border: 1px solid #D9D9D9;
+        padding: 0 20px;
+        border-radius: 4px;
+        font-size: 15px;
+        &:focus{
+            border-color: var(--primary);
+        }
+        &::placeholder{
+            font-size: 15px;
+            color: #929292;
+        }
+        &::-moz-placeholder{
+            font-size: 15px;
+            color: #929292;
+        }
+    }
+    textarea{
+        border: 1px solid #E0E0E0;
+        border-radius: 4px;
+        height: 150px;
+        padding: 20px;
+        font-size: 15px;
+        &:focus{
+            border-color: var(--primary);
+        }
+        &::placeholder{
+            font-size: 15px;
+            color: #929292;
+        }
+        &::-moz-placeholder{
+            font-size: 15px;
+            color: #929292;
+        }
+    }
+    .nice-select{
+        width: 100%;
+        height: 60px;
+        font-size: 16px;
+        line-height: 55px;
+        border-color: #D9D9D9;
+        &:focus{
+            border-color: var(--primary);
+        }
+        .list{
+            width: 100%;
+        }
+    }
+}
+
+.comment-post-remember{
+    margin-bottom: 40px;
+    padding-top: 20px;
+       input[type="checkbox"] {
+        display: none;
+        &:checked {
+            ~ {
+                label {
+                    &::before {
+                        -webkit-transform: scale(1);
+                        -moz-transform: scale(1);
+                        -ms-transform: scale(1);
+                        -o-transform: scale(1);
+                        transform: scale(1);
+                        z-index: 5;
+                        border: 0;
+                        background-color: transparent;
+                    }
+                    &::after{
+                        background-color: var(--primary);
+                        border-color: var(--primary) !important;
+                    }
+                }
+            }
+        }
+        ~label {
+            position: relative;
+            font-size: 15px;
+            color: #4D505B;
+            padding-left: 25px;
+            a{
+                text-decoration: underline;
+            }
+            &::after,
+            &::before{
+                position: absolute;
+                content: "";
+                font-family: "Font Awesome 6 Pro";
+                left: 0;
+                top: 3px;
+                width: 20px;
+                height: 20px;
+                border: 1px solid #D9D9D9;
+                border-radius: 6px;
+                transition: .2s;
+                z-index: 2;
+            }
+            &::before{
+                width: 12px;
+                height: 12px;
+                color: #fff;
+                left: 5px;
+                top: 4px;
+                font-size: 12px;
+                right: 3px;
+                bottom: 3px;
+                content: "\f00c";
+                font-family: "Font Awesome 6 Pro";
+                transform: scale(0);
+            }
+            &:hover{
+                cursor: pointer;
+            }
+        }
+    }
+ }
+.comment-btn{
+    .secondary-btn{
+        width: 100%;
+        padding: 16px 40px;
+    }
+}
+.contact-thumb{
+    position: relative;
+    overflow: hidden;
+    border-radius: 16px;
+    .author-wrapper{
+        position: absolute;
+        left: 50px;
+        bottom: 50px;
+        z-index: 2;
+        .author-thumb{
+            height: 80px;
+            width: 80px;
+        }
+    }
+      .author-content {
+        .author-name {
+            font: 400 36px/1 var(--ff-bebas);
+            letter-spacing: -2%;
+            color: var(--white);
+        }
+        .designation{
+            color: var(--white);
+            font-size: 20px;
+        }
+      }
+    &::before{
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(360deg, #1F503B 6.56%, rgba(31, 80, 59, 0.86) 12.48%, rgba(255, 255, 255, 0) 38.91%);
+    }
+}
+.contact-map{
+    height: 840px;
+    padding: 15px;
+    border-radius: 16px;
+    overflow: hidden;
+    background-color: var(--white);
+    margin-bottom: 160px;
+    iframe{
+        height: 100%;
+        width: 100%;
+        border-radius: 4px;
+    }
+}
+// privacy & policy css
+.privacy-list-title{
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+.privacy-list{
+    &:not(:last-child){
+        margin-bottom: 60px;
+    }
+    p{
+       font-size: 24px;
+       color: #4D505B; 
+       margin-bottom: 0;
+       line-height: 1.4;
+    }
+}
+.privacy-area{
+    max-width: 1200px;
+    margin: auto;
+    padding-top: 220px;
+    .update{
+      font-size: 40px;  
+    }
+}
+.privacy-top{
+    margin-bottom: 120px;
+}

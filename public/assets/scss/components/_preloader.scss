@@ -1,0 +1,43 @@
+@use '../utils' as *;
+
+/*----------------------------------------*/
+/*  3.6 Preloader css
+/*----------------------------------------*/
+.preloader{
+	position: fixed;
+	inset: 0px;
+	z-index: 99999;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100%;
+	width: 100%;
+	background-color: var(--white);
+}
+
+.loading {
+  border: 1px solid transparent;
+  border-color: transparent var(--primary) transparent var(--primary);
+  animation: rotate-loading 1.5s linear 0s infinite normal;
+  transform-origin: 50% 50%;
+  transition: all 0.5s ease-in-out;
+  height: 100px;
+  position: relative;
+  width: 100px;
+  border-radius: 100%;
+}
+@keyframes rotate-loading {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+.loading-icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  max-width: 66px;
+  transform: translate(-50%, -50%);
+}

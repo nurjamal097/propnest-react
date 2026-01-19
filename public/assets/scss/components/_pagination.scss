@@ -1,0 +1,52 @@
+@use '../utils' as *;
+
+/*----------------------------------------
+   3.5 Basic pagination
+-----------------------------------------*/
+.pagination-wrapper {
+    margin-top: 40px;
+    @media #{$md}{
+        margin-top: 60px;
+    }
+    @media #{$lg}{
+        margin-top: 80px;
+    }
+    .pagination {
+        justify-content: center;
+        gap: 10px;
+        @media #{$lg}{
+            gap: 12px;
+        }
+        .page-link {
+            padding: 0px;
+            margin: 0px;
+            height: 45px;
+            width: 45px;
+            border-radius: 50%;
+			font-size: 16px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid var(--black) !important;
+            color: var(--black);
+			border: 0;
+            @media #{$lg}{
+                height: 50px;
+                width: 50px;
+            }
+            &:hover {
+                background: var(--primary);
+                color: var(--white);
+                border-color: var(--primary) !important;
+            }
+            &:focus{
+                box-shadow: none;
+            }
+        }
+        .active {
+			background: var(--primary);
+            color: var(--white);
+            border-color: var(--primary) !important;
+        }
+    }
+}

@@ -1,0 +1,121 @@
+@use '../../utils' as *;
+
+/*----------------------------------------*/
+/*  8.11 Testiomonial css
+/*----------------------------------------*/
+.testimonial-area{
+    margin: 40px;
+}
+.testimonial-top-content{
+    display: grid;
+    grid-template-columns: 800px 1fr;
+     justify-items: end;
+     align-items: center;
+     margin-bottom: 120px;
+    .section-text{
+        max-width: 560px;
+    }
+}
+.author-wrapper{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    .author-thumb{
+        height: 55px;
+        width: 55px;
+        border-radius: 50%;
+        overflow: hidden;
+    }
+}
+.author-content{
+    .author-name{
+        font-size: 18px;
+        font-weight: 400;
+        margin-bottom: 4px;
+        @media #{$sm}{
+            font-size: 16px;
+            margin-bottom: 2px;
+        }
+        @media #{$md}{
+            font-size: 18px;
+        }
+        @media #{$lg}{
+            font-size: 20px;
+        }
+    }
+    .designation{
+        font-size: 16px;
+        @media #{$sm}{
+            font-size: 12px;
+        }
+        @media #{$md}{
+            font-size: 16px;
+        }
+    }
+}
+.testimonial-single-inner{
+    background-color: #F0F0F0;
+    padding: 60px;
+    padding-right: 120px;
+    border-radius: 16px;
+    .quote-icon{
+        margin-bottom: 25px;
+        @media #{$md}{
+            margin-bottom: 45px;
+        }
+    }
+    p{
+        font-size: 18px;
+        color: var(--black);
+        margin-bottom: 25px;
+        line-height: 1.5;
+        @media #{$sm}{
+            font-size: 20px;
+        }
+        @media #{$md}{
+            font-size: 28px;
+            margin-bottom: 45px;
+        }
+        @media #{$lg}{
+            font-size: 22px;
+        }
+        @media #{$xl}{
+            font-size: 26px;
+        }
+        @media #{$xxl}{
+            font-size: 28px;
+        }
+        @media #{$xxxl}{
+            font-size: 32px;
+        }
+    }
+}
+.pagintion_wrapper{
+    margin-top: 40px;
+   .swiper-pagination{
+     position: inherit;
+     display: flex;
+     gap: 7px;
+     justify-content: center;
+     .swiper-pagination-bullet{
+        height: 12px;
+        width: 12px;
+        border-radius: 50%;
+        opacity: 1;
+        background-color: #F0F0F0;
+        margin: 0;
+        &.swiper-pagination-bullet-active{
+            background-color: var(--secondary);
+        }
+     }
+   } 
+}
+
+// testimonial-two-css
+.testimonial-two{
+    padding-left: 40px;
+    padding-right: 40px;
+    .testimonial-single-inner{
+        background-color: var(--white);
+    }
+}

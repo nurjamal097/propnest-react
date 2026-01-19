@@ -1,0 +1,139 @@
+@use "../utils" as *;
+
+/*----------------------------------------*/
+/*  3.4 page-title css
+/*----------------------------------------*/
+.about-page-title{
+    background-color: var(--white);
+    padding-top: 140px;
+    @media #{$lg}{
+        padding-top: 240px;
+    }
+    .page-title-text{
+        max-width: 610px;
+        margin: 0 0 0 auto;
+    }
+}
+.page-title-text{
+    h4{
+        font-size: 24px;
+        margin-bottom: 10px;
+        color: var(--primary);
+        @media #{$sm}{
+            font-size: 28px;
+        }
+        @media #{$sm}{
+            margin-bottom: 20px;
+        }
+        @media #{$lg}{
+            font-size: 32px;
+        }
+    }
+    p{
+        color: var(--black);
+    }
+    .theme-btn{
+        background-color: transparent;
+        border: 1px solid var(--primary);
+        &:hover{
+            background-color: var(--primary);
+            span{
+                color: var(--white);
+            }
+        }
+    span{
+        color: var(--black);
+        span{
+            span{
+                line-height: 1px;
+                margin-left: 4px;
+            }
+        }
+    }
+}
+}
+.page-title{
+     font-size: 28px;
+     @media #{$sm}{
+        font-size: 38px;
+     }
+     @media #{$md}{
+        font-size: 45px;
+     }
+     @media #{$xl}{
+        font-size: 55px;
+     }
+     @media #{$xxl}{
+        font-size: 60px;
+     }
+    span{
+        color: var(--primary);
+    }
+}
+.page-title-area{
+     margin-top: 135px;
+     margin-left: 15px;
+     margin-right: 15px;
+     padding: 160px 0;
+     background: center / cover no-repeat;
+     position: relative;
+     overflow: hidden;
+     border-radius: 15px;
+     text-align: center;
+     z-index: 2;
+     &::before{
+        position: absolute;
+        content: '';
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 100%;
+        width: 100%;
+        background-color: rgba($color: #1F503B, $alpha: 0.9);
+        z-index: -1;
+     }
+     .boking-wrapper{
+        position: inherit;
+        left: 0;
+        transform: translateX(0);
+        bottom: 0;
+    }
+}
+.page-title{
+    font: 400 180px var(--ff-bebas);
+    letter-spacing: -2%;
+    color: var(--white);
+}
+.page-title-header{
+    top: 10px !important;
+    .main-menu{
+        background-color: var(--bg-gray);
+        ul{
+            li{
+                a{
+                    color: var(--black);
+                    &:hover{
+                        color: var(--secondary) !important;
+                    }
+                    &::before{
+                        background-color: var(--secondary) !important;
+                    }
+                }
+            }
+            li.current-menu-ancestor > a{
+                color: var(--secondary) !important;
+            }
+            li.current-menu-item > a{
+                color: var(--secondary) !important;
+            }
+        }
+    }
+    .header-contact{
+        a{
+            color: var(--black);
+        }
+        img {
+          filter: invert(100%);
+        }
+    }
+}

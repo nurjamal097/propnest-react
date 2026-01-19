@@ -1,0 +1,72 @@
+
+:root {
+    /**
+    @font family declaration
+    */
+    --ff-body: 'NeuSans Trial';
+    --ff-heading: 'NeuSans Trial';
+    --ff-lunar: 'Lunar Type';
+    --ff-bebas: "Bebas Neue", sans-serif;
+    --ff-fontawesome: "Font Awesome 6 Pro";
+    --ff-icomoon: "icomoon";
+
+    /**
+    @color declaration
+    */
+
+    // Common Color
+    --white: #FFFFFF;
+    --black: #111111;
+    --placeholder: #828282;
+    --selection: #262626;
+    --bg-gray: #F0F0F0;
+    --text-body: #454545;
+
+
+    // Heading Color
+    --heading: #111111;
+
+    // Theme Color
+    --primary: #ECA336;
+    --secondary: #1F503B;
+
+
+ 
+    // Border Color
+    --border-primary: #E0E0E0;
+    --border-black: #2F3735;
+
+
+    /**
+    @font weight declaration
+    */
+    --fw-normal: normal;
+    --fw-thin: 100;
+    --fw-elight: 200;
+    --fw-light: 300;
+    --fw-regular: 400;
+    --fw-medium: 500;
+    --fw-sbold: 600;
+    --fw-bold: 700;
+    --fw-ebold: 800;
+    --fw-black: 900;
+
+    /**
+    @font size declaration
+    */
+    --fs-body: 16px;
+    --fs-p: 16px;
+    --fs-h1: 64px;
+    --fs-h2: 48px;
+    --fs-h3: 40px;
+    --fs-h4: 32px;
+    --fs-h5: 24px;
+    --fs-h6: 20px;
+    --fs-b1: 14px;
+    --fs-b2: 16px;
+    --fs-b3: 18px;
+  }
+  $black: #21242A;
+  $white: #FFFFFF;
+
+  

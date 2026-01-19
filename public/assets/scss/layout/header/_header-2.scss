@@ -1,0 +1,30 @@
+@use '../../utils' as *;
+
+/*----------------------------------------*/
+/*  4.2 Header Style 2
+/*----------------------------------------*/
+.header-two{
+    border-bottom: 1px solid #D9D9D9;
+    top: 0;
+    .main-header{
+        padding: 35px 0;
+    }
+    .main-menu{
+        background-color: var(--white);
+        ul{
+            li{
+                a{
+                    color: var(--black);
+                }
+            }
+        }
+    }
+    .header-contact {
+        a{
+            color: var(--black);
+        }
+        img {
+            filter: invert(100%);
+        }
+    }
+}

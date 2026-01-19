@@ -1,0 +1,69 @@
+@use "../../utils" as *;
+
+/*----------------------------------------*/
+/*  8.10 Team css
+/*----------------------------------------*/
+.team-area{
+    padding-left: 50px;
+    padding-right: 50px;
+}
+.team-top-content{
+    display: grid;
+    grid-template-columns: 1000px 1fr;
+    justify-items: end;
+    align-items: center;
+    margin-bottom: 50px;
+    .section-text{
+        max-width: 580px;
+    }
+}
+.team-author-details{
+    max-width: 950px;
+    .quote-icon{
+        font-size: 60px;
+        line-height: 1;
+        color: var(--secondary);
+        margin-bottom: 20px;
+    }
+    p{
+        font-size: 32px;
+        margin-bottom: 70px;
+    }
+    .designation{
+        font: 400 24px var(--ff-bebas);
+    }
+}
+.member-name{
+    font: 400 36px var(--ff-bebas);
+}
+.team-thumb{
+    overflow: hidden;
+    border-radius: 16px;
+    &:hover{
+        img{
+            transform: scale(1.05);
+        }
+    }
+}
+.team-single{
+    padding: 20px;
+    border-radius: 16px;
+    background-color: #FFF8F8;
+    display: grid;
+    grid-template-columns: 380px 1fr;
+    gap: 60px;
+    align-items: center;
+    position: relative;
+    &:not(:last-child){
+        margin-bottom: 20px;
+    }
+}
+.team-list{
+    position: absolute;
+    right: 120px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #E7E1E1;
+    letter-spacing: -2%;
+    font: 300 220px var(--ff-lunar);
+}

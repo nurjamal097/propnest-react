@@ -1,0 +1,95 @@
+@use '../../utils' as *;
+
+/*----------------------------------------*/
+/*  8.3 Blog css
+/*----------------------------------------*/
+.blog-area{
+  margin: 0 60px;
+}
+.blog-top{
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  align-items: center;
+  padding-bottom: 30px;
+  margin-bottom: 60px;
+  border-bottom: 1px solid #001501;
+}
+.blog-title{
+  font: 400 200px/1 var(--ff-lunar);
+}
+.navigation__wrapper{
+  display: flex;
+  gap: 15px;
+   button{
+    height: 90px;
+    width: 90px;
+    border-radius: 50%;
+    border: 1px solid var(--secondary);
+    &:hover{
+      background-color: var(--secondary);
+      img{
+        filter: brightness(0) invert(1);
+      }
+    }
+   }
+}
+.blog-content{
+  padding-right: 20px;
+}
+.blog-single-title{
+  font-size: 32px;
+  margin-bottom: 30px;
+  a{
+    &:hover{
+      color: var(--secondary);
+    }
+  }
+}
+.blog-thumb{
+  margin-bottom: 60px;
+  overflow: hidden;
+  &:hover{
+    img{
+      transform: scale(1.05);
+    }
+  }
+}
+// blog-style-two
+.blog-single-title-2{
+  font-size: 24px;
+  font-weight: 500;
+  margin-bottom: 35px;
+  a{
+    &:hover{
+      color: var(--primary);
+    }
+  }
+}
+.blog-thumb-2{
+  margin-bottom: 35px;
+  border-radius: 16px;
+  overflow: hidden;
+  img{
+    width: 100%;
+  }
+  &:hover{
+    img{
+      transform: scale(1.05);
+    }
+  }
+}
+
+// blog-page-css
+.update-blog{
+  padding-left: 40px;
+  padding-right: 40px;
+  .section-title-two{
+    margin-bottom: 50px;
+  }
+}
+.blog-item-wrapper{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 60px 30px;
+}

@@ -1,0 +1,44 @@
+@use "../../utils" as *;
+
+/*----------------------------------------*/
+/*  8.4 Architecture css
+/*----------------------------------------*/
+.architecture-area{
+  margin: 0 20px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+  @media #{$sm}{
+    margin: 0 40px;
+    grid-template-columns: 1050px 1fr;
+    gap: 0;
+  }
+  .section-text-wrapper{
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    justify-content: space-between;
+    gap: 20px;
+    @media #{$sm}{
+      gap: 0;
+    }
+    .section-text{
+      max-width: 490px;
+    }
+  }
+}
+.architecture-thumb {
+    img {
+      width: 100%;
+    clip-path: url(#kkk);
+    -webkit-clip-path: url(#kkk);
+  }
+}
+.section-text{
+  p{
+    color: var(--black);
+    @media #{$sm}{
+      margin-bottom: 0;
+    }
+  }
+}
